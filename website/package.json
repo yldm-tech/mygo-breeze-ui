@@ -10,23 +10,23 @@
     "test": "vp test --run"
   },
   "dependencies": {
-    "@tanstack/react-form": "^1.33.5",
-    "@tanstack/react-query": "^5.105.3",
-    "@tanstack/react-router": "^1.170.46",
+    "@tanstack/react-form": "^1.33.6",
+    "@tanstack/react-query": "^5.108.6",
+    "@tanstack/react-router": "^1.171.0",
     "@tanstack/react-table": "^9.3.1",
-    "@yldm-tech/ai-logo": "^1.14.0",
-    "lucide-react": "^1.67.0",
+    "@yldm-tech/ai-logo": "^1.22.0",
+    "lucide-react": "^1.88.0",
     "motion": "^14.9.0",
     "react": "^19.3.1",
     "react-dom": "^19.3.1",
     "zod": "^4.6.7",
-    "zustand": "^5.0.16"
+    "zustand": "^5.1.0"
   },
   "devDependencies": {
-    "@tailwindcss/vite": "^4.3.4",
-    "@types/react": "^19.3.0",
+    "@tailwindcss/vite": "^4.3.5",
+    "@types/react": "^19.3.3",
     "@types/react-dom": "^19.3.0",
-    "@vitejs/plugin-react": "^6.2.1",
+    "@vitejs/plugin-react": "^6.3.1",
     "tailwindcss": "^4.3.3",
     "typescript": "^7.0.2",
     "vite": "catalog:",
